@@ -4,16 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>特定商取引法に基づく表記｜スマ塾</title>
-<meta name="description" content="スマ塾（運営：合同会社SyUNi）の特定商取引法に基づく表記です。スタンダード（ホームページ制作つきの月額）の料金を税込で掲載しています（2026年11月22日改定）。">
+<meta name="description" content="スマ塾のスタンダード・発信プランの税込料金、契約期間、自動更新、30日間の無料お試し、解約方法、事業者情報をご確認いただけます。">
 <meta name="robots" content="noindex, follow">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/sj-app/press-mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Shippori+Mincho:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#F7F4ED;--white:#FFF;--ink:#22252B;--ink-soft:#555962;
+  --paper:#F3F5F8;--white:#FFF;--ink:#22252B;--ink-soft:#555962;
   --blue:#24519E;--blue-deep:#1B3D78;--line:rgba(34,37,43,.16);--max:840px;
   --serif:"Shippori Mincho",serif;--sans:"Zen Kaku Gothic New",sans-serif;
 }
@@ -37,7 +34,6 @@ dl{margin:0}
 .row:last-child{border-bottom:none}
 dt{background:var(--paper);font-weight:700;font-size:.88rem;padding:20px 22px;border-right:1px solid var(--line)}
 dd{padding:20px 22px;font-size:.9rem;color:var(--ink)}
-dd .todo{color:#b4441f;font-weight:700}
 .note{margin-top:26px;font-size:.8rem;color:var(--ink-soft);line-height:2}
 footer{border-top:1px solid var(--line);padding:30px 0;font-size:.78rem;color:var(--ink-soft)}
 .foot-in{max-width:var(--max);margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -47,42 +43,114 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-size:.78rem;color:va
   dt{border-right:none;border-bottom:1px solid var(--line)}
   main{padding:44px 0 70px}
 }
+dd{min-width:0;font-size:1rem}
+dd p+p{margin-top:.8em}
+dd strong{color:var(--blue-deep)}
+dd a,.lead a{color:var(--blue);text-underline-offset:.2em}
+.lead{font-size:1rem;margin-bottom:1.4rem}
+.ld-nav{display:flex;gap:.45rem 1.2rem;flex-wrap:wrap;margin-bottom:2rem}
+.ld-nav a{font-weight:700;color:var(--blue);text-underline-offset:.24em;padding:.35rem 0}
+@media(max-width:700px){.row{grid-template-columns:minmax(0,1fr)}dt{border-right:0;border-bottom:1px solid var(--line)}dd,dt{padding:16px}}
+header .logo,.back{min-width:0}
+@media(max-width:450px){.back{max-width:43%}.logo small{letter-spacing:.02em}}
+.header-in,.foot-in,main{overflow-wrap:anywhere}
+header{background:rgba(255,255,255,.97)}
+main [id]{scroll-margin-top:7rem}
+main :target{background-color:#e9f0fc}
+a:focus-visible{outline:3px solid #24519e;outline-offset:3px}
+header a,.foot-in a,.ld-nav a{display:inline-flex;align-items:center;min-height:44px}
+.foot-in a{max-width:100%;white-space:normal;text-decoration:underline;text-underline-offset:.23em}
+.foot-in>nav{display:flex;flex-wrap:wrap;column-gap:1.25em;font-size:.9rem;min-width:0}
+.foot-in{align-items:center}
+.foot-in>span{font-size:.85rem}
+main .lead{font-size:1rem;margin-bottom:1.35rem}
+.ld-nav{display:flex;flex-wrap:wrap;gap:.2rem 1.3rem;border-block:1px solid var(--line);padding:.6rem 0;margin-bottom:1.8rem}
+.ld-nav a{font-weight:700;line-height:1.5;font-size:.94rem;text-underline-offset:.2em;max-width:100%;color:var(--blue)}
+main .note{font-size:.92rem;line-height:1.8}
+main p,main li,dd,dt{font-size:1rem}
+main h2{font-size:clamp(1.12rem,3vw,1.32rem)}
+main h3{font-size:1.05rem}
+dd,dt,.header-in>*{min-width:0}
+@media(max-width:700px){
+  header{position:static}
+  main [id]{scroll-margin-top:1rem}
+  main{padding:2.25rem 0 3rem}
+  .header-in,.foot-in,.wrap{padding-inline:18px}
+  .header-in{gap:12px;padding-block:10px}
+  .logo{gap:6px;font-size:1.08rem}
+  .logo small{letter-spacing:.015em}
+  .back{font-size:.82rem}
+  main h2{margin-top:2rem}
+  .foot-in{gap:8px}
+  .ld-nav{column-gap:1rem}
+}
+@media(max-width:360px){.logo small{display:none}.back{white-space:nowrap}.logo{letter-spacing:.02em}}
+:root{
+ --paper:#ffffff;--white:#ffffff;--ink:#132b4a;--ink-soft:#41556a;
+ --blue:#24519e;--blue-deep:#1b3d78;--line:#c4d1df;--max:900px;
+ --sans:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic Medium","Yu Gothic",Meiryo,"Noto Sans JP",sans-serif;
+ --serif:var(--sans)
+}
+body{letter-spacing:.017em;line-height:2;line-break:strict}
+header{background:#ffffff;backdrop-filter:none}
+a:hover{color:#1b3d78}
+.header-in .logo{color:var(--blue);font-family:var(--serif);letter-spacing:.032em;font-size:1.67rem;gap:.3rem;font-weight:700;line-height:1.32;white-space:nowrap}
+.logo img{width:1.37em;height:1.37em;margin-left:-.21em}
+.logo small{display:inline;margin-left:1.2rem;font:500 .75rem/1.7 var(--sans);letter-spacing:.065em}
+.back{font-weight:500;min-height:44px}
+main h1{font-size:clamp(1.48rem,4.2vw,2.4rem);font-feature-settings:"palt";line-height:1.65;margin:0 0 .66em;text-wrap:balance}
+main h2{color:#173c69}
+.ld-nav a{font-weight:500;text-decoration-color:#8ba5bc}
+.tbl{border-radius:0;background:var(--paper)}dt{background:#f2f6fb}
+main :target,main :target>dt{background:#fff0da}
+a:focus-visible{outline:2px solid #1b3d78;outline-offset:3px}
+@media(max-width:610px){.header-in .logo{font-size:min(1.55rem,6.7vw)}.logo small{display:none}.back{font-size:.82rem}.ld-nav a{font-size:.915rem}.ld-nav{column-gap:1.23rem}}
+@media print{header{position:static}body{background:white}h1,h2,h3{break-after:avoid}.row{break-inside:avoid}}
 </style>
 </head>
 <body>
 <header>
   <div class="header-in">
-    <a class="logo" href="index.html"><span class="dot"></span><span>スマ塾<small>学習塾専門のWeb支援</small></span></a>
-    <a class="back" href="index.html">← サービスページに戻る</a>
+    <a class="logo" href="index.html"><img width="36" height="36" src="assets/sj-app/press-mark.svg" alt=""><span>スマ塾<small>学習塾のホームページ制作</small></span></a>
+    <a class="back" href="index.html">← トップへ</a>
   </div>
 </header>
 
 <main>
   <div class="wrap">
     <h1>特定商取引法に基づく表記</h1>
-    <p class="lead">「特定商取引に関する法律」第11条に基づき、以下のとおり表示します。（2026年11月22日 改定）</p>
+    <p class="lead">学習塾・教室を運営する事業者向けのサービスです。金額はすべて税込です。準備が整い次第、アプリの受付を始めます。<a href="waitlist/index.html">事前登録</a>は無料です。受付開始のご案内をお送りします。登録だけで無料お試しや有料契約が始まることはありません。</p>
+      <nav class="ld-nav" aria-label="特定商取引法に基づく表記の目次"><a href="#standard">スタンダード</a><a href="#discount">先行割引</a><a href="#hassin">発信プラン</a><a href="#trial">無料お試し</a><a href="#features">利用範囲</a><a href="#costs">別途費用</a><a href="#payment">支払い</a><a href="#start">提供開始</a><a href="#cancel">更新・解約</a><a href="#delivery">納品</a><a href="#refund">返金</a></nav>
 
     <div class="tbl">
       <dl>
         <div class="row"><dt>販売事業者名</dt><dd>合同会社SyUNi</dd></div>
         <div class="row"><dt>運営統括責任者</dt><dd>小田 一勲</dd></div>
-        <div class="row"><dt>所在地</dt><dd>〒540-0038　大阪府大阪市中央区内淡路町2-1-10</dd></div>
-        <div class="row"><dt>電話番号</dt><dd>080-3972-3945</dd></div>
-        <div class="row"><dt>メールアドレス</dt><dd>oda@syuni.jp</dd></div>
-        <div class="row"><dt>ホームページURL</dt><dd>https://smart-juku.syuni.jp/</dd></div>
-        <div class="row"><dt>販売価格</dt><dd><strong>表示価格はすべて税込です。</strong><br>＜スマ塾 スタンダード（ホームページ制作つきの月額）＞<br>・月額：14,800円（年払い：147,600円。月あたり12,300円で、月払いより30,000円お得）<br>・制作費：0円（標準8ページ。聞き取りをもとに当社が原稿を作ります）<br>・含むもの：ホームページの制作・公開、サーバー、保守、公開後の軽微な修正（当社が承ります。月2回まで。文章・画像・PDFの差し替えなど。レイアウトの作り替えとページの追加は含みません）<br>・先行10塾：月9,800円（月払いのみ）。1年の契約を更新したあとも、同じ料金です。2026年12月31日までのお申し込みが対象で、それより前に10塾に達したときは、その時点で受付を終えます。<br>・初期費用：0円<br>　塾長さまがご自身でホームページを直したり、発信したりできる画面は、2027年1月をめどに公開し、スタンダードの塾さまは追加の料金なしでお使いいただけます。公開の時期はメールでお知らせします。<br>＜オプション（別見積り）＞<br>・フルオーダーのホームページ（一点もの）<br>・人による広告運用</dd></div>
-        <div class="row"><dt>商品代金以外の必要料金</dt><dd>独自ドメインの取得費・更新料（塾さま名義での取得となります）、有料の外部サービスの利用料は、別途ご負担ください。</dd></div>
-        <div class="row"><dt>お支払い方法</dt><dd>クレジットカード（Stripe）のみです。</dd></div>
-        <div class="row"><dt>お支払い時期</dt><dd>月払い：1回目はお申し込みの日にお支払いいただきます。2回目からは毎月の同じ日（その日がない月は月末）に、クレジットカードで自動で引き落とされます。日割りはしません。<br>年払い：お申し込みの日に1年分。そのあとは、お申し込みの日から1年ごとに次の1年分です。<br>オプション：見積書に記載の時期です。</dd></div>
-        <div class="row"><dt>サービスの提供時期</dt><dd>最初のお支払いを確認した日から、お申し込みの順に制作を始めます。始める月は、お申し込みのあとにお知らせします。<br>必要な素材がそろってから1か月ほどを目安に公開します（記事の移行が多い場合などはご相談します）。公開前の修正は2回までです。</dd></div>
-        <div class="row"><dt>契約期間・更新・解約</dt><dd><strong>最初の1年が契約期間</strong>です（月払いでお申し込みの日から12回、または年払い）。途中でおやめになる場合は、1年が終わるまでの月額をお支払いいただきます。<br>1年のあとは、同じ料金で<strong>1か月ごとに自動で更新</strong>します（年払いは1年ごと）。<br>解約は、<strong>止めたい日の2か月前まで</strong>に、メールか公式LINEでお申し出ください。お支払い済みの期間の終わりで止まります。最初の1年の途中でお申し出の場合は、1年が終わるときに止まります。<br>年払いは、更新の3か月前にメールでお知らせします。途中でおやめになっても、お支払いいただいた1年分は返金しません。</dd></div>
-        <div class="row"><dt>ドメイン・納品データの帰属</dt><dd>独自ドメインは塾さま名義で取得・登録します。<br>1年の契約を終えたあとにおやめになっても、ホームページとドメインは塾さまのものとして、そのままお使いいただけます。おやめになるときは、ホームページのデータを書き出してお渡しします。<br>テンプレートの共通部分・オープンソースのプログラム・第三者の写真素材は、それぞれの利用条件に基づいて塾さまに利用を許諾します。塾さまからお預かりした写真・原稿の権利は塾さまのままです。</dd></div>
-        <div class="row"><dt>キャンセル・返品について</dt><dd>本サービスは制作・支援の役務提供のため、制作着手後のお客様都合によるキャンセル・返金は原則としてお受けできません。</dd></div>
+        <div class="row"><dt>所在地</dt><dd>〒540-0038　大阪府大阪市中央区内淡路町2-1-10 アストレア内淡路301号室</dd></div>
+        <div class="row"><dt>電話番号</dt><dd><a href="tel:08039723945">080-3972-3945</a></dd></div>
+        <div class="row"><dt>メールアドレス</dt><dd><a href="mailto:oda@syuni.jp">oda@syuni.jp</a></dd></div>
+        <div class="row"><dt>ホームページURL</dt><dd><a href="https://smart-juku.syuni.jp/">https://smart-juku.syuni.jp/</a></dd></div>
+        <div class="row" id="standard"><dt>販売価格<br>スタンダード</dt><dd><p><strong>ホームページ制作つき。初期費用・標準の制作費は0円です。</strong></p><p>月払いは月額14,800円。最初の1年は12回で計177,600円です。</p><p>年払いは年額147,600円を一括でお支払いいただきます（月換算12,300円）。</p><p>標準8ページの制作・初回公開、サーバー、保守を含みます。公開後は塾で更新できる画面をご用意します。修正の代行、定期レポート、日々の表示確認、ドメイン更新の代行は、事前に個別に合意した範囲で承ります。</p><p>無料お試しはありません。<a href="#payment">お申し込みの日から課金</a>が始まり、<a href="#cancel">最低利用期間は1年</a>です。</p></dd></div>
+        <div class="row" id="discount"><dt>先行割引</dt><dd><p><strong>スタンダードの月払いのみ対象です。</strong>毎月5,000円引きで月額9,800円。最初の1年は12回で計117,600円です。同じ月払いの契約を継続する間、割引が続きます。</p><p>コードの利用期限は2027年1月31日23時59分（日本時間）まで。コードの利用が合計10回に達した時点で終了します。</p><p>事前登録で枠は確保されません。受付開始時に期限内で枠が残っていれば、利用方法をご案内します。決済画面でコードを入力し、割引後の金額を確認してからお申し込みください。年払いと発信プランは対象外です。</p></dd></div>
+        <div class="row" id="hassin"><dt>販売価格<br>発信プラン</dt><dd><p><strong>今のホームページを使いながら、AI相談、ブログやSNSの原稿作成、発信前の点検ができます。</strong>できた記事はお使いのホームページに貼り付けてください。ホームページの制作・保守や他社サイトの直接更新は含みません。</p><p>月払いは月額9,800円。最初の有料期間は3か月で計29,400円です。</p><p>年払いは年額98,400円を一括でお支払いいただきます（月換算8,200円）。年払いの契約期間は1年です。</p><p>無料お試しを利用せずに申し込むと、<a href="#payment">申込日から料金がかかります</a>。どちらのお支払い方法も<a href="#cancel">自動更新</a>です。</p></dd></div>
+        <div class="row" id="trial"><dt>発信プランの<br>30日間無料お試し</dt><dd><p>フリープランの塾が1塾につき1回、クレジットカードを登録してお試しいただけます。開始日を1日目とします。</p><p><strong>継続しない場合は、アプリの「プラン」に表示された受付期限（30日目）までに<a href="#cancel">解約をお申し出ください</a>。</strong>無料期間の終了までご利用いただけ、その後はフリーに戻ります。料金はかかりません。</p><p>期限までにお申し出がない場合、31日目から発信プランの月払いに自動で移ります。月額9,800円、初回の支払いから最低3か月で計29,400円です。その後は1か月ごとに自動更新します。</p></dd></div>
+        <div class="row" id="features"><dt>フリー・機能の範囲</dt><dd><p><strong>フリープラン</strong>　0円で、AI相談は月3回までです。有料プランや無料お試しには別途お申し込みが必要です。</p>
+        <p><strong>発信プラン・スタンダード</strong>　AI相談、投稿の下書き、お便り、クチコミへの返信案などは合わせて月200回までです。1つの相談は10往復までです。AIで作成するブログは月8本までで、手書きの記事はこの8本に含めません。ブログとSNSの下書きをまとめて新規作成した場合は、ブログ1本と、月200回のうち1回を使います。</p>
+        <p>スタンダードでAIにホームページの修正を依頼できる回数は、初回公開まで合計20回、公開後は月20回です。ホームページの修正依頼からAIでブログを新たに追加すると、ブログ1本とホームページ修正1回を使います。</p>
+        <p>SNSの原稿はコピーしてお使いいただけます。アプリからの直接投稿・予約配信は、対応を開始し、必要な連携を済ませた媒体に限ります。公式LINEの配信には別途書面での取り決めが必要です。広告の作成・変更・自動調整は含みません。</p></dd></div>
+        <div class="row" id="options"><dt>オプション</dt><dd><p>当社に依頼する追加ページの制作、全面的なデザイン変更、フルオーダーのホームページ、人による広告運用などは別途お見積もりします。</p></dd></div>
+        <div class="row" id="costs"><dt>商品代金以外の必要料金</dt><dd><p>独自ドメインの取得・更新費（塾さま名義）、ご利用の外部サービスの有料プランなどの料金は、別途ご負担ください。</p></dd></div>
+        <div class="row" id="card"><dt>お支払い方法</dt><dd><p>アプリでのお支払いはクレジットカード（Stripe）です。</p></dd></div>
+        <div class="row" id="payment"><dt>お支払い時期</dt><dd><p>無料お試しを利用せずに有料プランに申し込む場合、初回のお支払いは申込日です。ホームページの公開前でも課金が始まります。無料お試しから継続する場合は、31日目が初回のお支払い日です。</p><p>月払いは毎月1か月分、年払いは毎年1年分を自動で決済します。Stripeの更新時刻は協定世界時（UTC）を基準とするため、月末などは日本時間での決済日が前後することがあります。日割りはありません。オプションの支払い時期は見積書に記載します。</p></dd></div>
+        <div class="row" id="start"><dt>サービスの提供時期</dt><dd><p><strong>スタンダード</strong>　初回のお支払いを確認してから、お申し込み順に制作を進めます。必要な素材がそろってから約1か月が公開の目安です。初回公開前に当社の制作担当へ依頼できる修正は2回までです。アプリでAIに依頼する修正とは別です。記事・写真の移行や独自ドメインの切り替えは、現在のサイトを確認し、移せる範囲と日程を個別にご案内します。</p><p><strong>発信プラン</strong>　有料契約は決済確認後、無料お試しはカードの登録を含む申込手続きの完了後からご利用いただけます。</p></dd></div>
+        <div class="row" id="cancel"><dt>契約期間・更新・解約</dt><dd><p><strong>受付方法</strong>　塾長がアプリの「プラン」からいつでも解約をお申し出いただけます。<a href="mailto:oda@syuni.jp">メール</a>・スマ塾の公式LINEでも受け付けます。解約の受付日と利用終了日は異なります。<a href="data-deletion.html">外部連携の解除やデータ削除</a>だけでは有料契約は終了しません。</p><p><strong>スタンダード</strong>　最初の1年間は、途中で解約を申し出ても1年分の料金がかかります。その後は月払いなら1か月、年払いなら1年ごとに自動更新します。更新を止めるには、更新日の2か月前までにお申し出ください。最初の1年を満たし、かつ申出日から2か月以上先にある最初の更新日の前日までご利用いただけます。</p><p><strong>発信プラン</strong>　月払いの最低利用期間は初回のお支払いから3か月です。その後は1か月ごと、年払いは最初から1年ごとに自動更新します。更新を止めるには、更新日の前日までにお申し出ください。月払いの最初の3か月は、その期間の最終日まで料金がかかります。無料お試し中の期限は<a href="#trial">上の説明</a>をご覧ください。</p><p><strong>年払い共通</strong>　自動更新される場合は、更新の3か月前にメールでお知らせします。途中で解約を申し出た場合も、お支払い済みの1年分の返金はありません。期間の終わりまでご利用いただけます。</p></dd></div>
+        <div class="row" id="delivery"><dt>ドメイン・納品データの帰属</dt><dd>スタンダードの独自ドメインは塾さま名義で取得・登録します。<br>1年の契約を終えたあとにおやめになっても、ホームページとドメインは塾さまのものとして、引き続きお使いいただけます。おやめになるときは、ホームページのデータを書き出してお渡しします。移行後も公開を続ける場合は、移転先のサーバーの用意とドメインの更新が必要です。<br>テンプレートの共通部分・オープンソースのプログラム・第三者の写真素材は、それぞれの利用条件に基づいて塾さまに利用を許諾します。塾さまからお預かりした写真・原稿の権利は塾さまのままです。</dd></div>
+        <div class="row" id="refund"><dt>キャンセル・返品について</dt><dd>本サービスは制作・支援の役務提供のため、制作着手後のお客様都合によるキャンセル・返金は原則としてお受けできません。</dd></div>
       </dl>
     </div>
 
-    <p class="note">
-      2026年11月21日までにお申し込みいただいた塾さまは、お申し込み時の条件のまま続きます。<br>本表記の内容は予告なく変更する場合があります。最新の内容は本ページに掲載します。（最終改定：2026年11月22日）
+    <p class="note" id="existing">
+      すでにご契約の塾さまには、2026年11月21日以前のお申し込みを含め、お申し込み時の料金と合意済みの提供条件が引き続き適用されます。
     </p>
   </div>
 </main>
@@ -90,7 +158,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-size:.78rem;color:va
 <footer>
   <div class="foot-in">
     <span>© 2026 合同会社SyUNi</span>
-    <span><a href="index.html">サービスページ</a>　/　<a href="/privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー</a></span>
+    <nav aria-label="関連ページ"><a href="index.html">サービスページ</a><a href="terms.html">利用規約</a><a href="privacy.html">プライバシーポリシー</a><a href="data-deletion.html">データの削除</a></nav>
   </div>
 </footer>
 </body>
